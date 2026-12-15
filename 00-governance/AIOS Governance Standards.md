@@ -1,6 +1,6 @@
 # AIOS Governance Standards
 
-Version 1.1 | Status: Published | Approved by the Owner (Bob), 2026-12-15 | Location on PC: 00 System\Governance\AIOS Governance Standards.md (synced copy)
+Version 1.1 | Status: Published | Approved by the Owner, 2026-12-15 | A synced copy is kept with the domain's governance documents
 Sits under: AI Operating System - Operating Principles. Peer of: AI Business Asset Production Standard (documents).
 
  Master copy: GitHub repo `ai-operating-system`, file `00-governance/standards.md`. Any other copy is a synced copy (GOV-005). Change only the master and bump the version (GOV-009).
@@ -42,8 +42,8 @@ Working -> Published -> Deprecated (target 60 days) -> Archived, the same status
 Edit the master only; bump the version (major = behaviour change, minor = wording or fix); add a dated change note. Rule changes go in the rule pack, not the task prompt. Behaviour changes to a LIVE workflow run in TEST first.
 
 ## GOV-010 Needs Owner Queue (v1.0)
-Every run ends with a Needs Owner section listing anything it could not decide under GOV-001. The domain profile sets the heading and the person. InXpress: heading "Needs Robert", person Bob (Robert) Daigle.
+Every run ends with a Needs Owner section listing anything it could not decide under GOV-001. The domain profile sets the heading and the person. The InXpress profile sets its own heading.
 
 ## Change history
-- 1.0 2026-12-15 Approved by Bob.
+- 1.0 2026-12-15 Approved by the Owner.
 - 1.1 2026-12-15 Lifecycle and document naming aligned with AI Business Asset Production Standard. GOV-001 unchanged.

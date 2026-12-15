@@ -16,4 +16,4 @@ Layers: Governance -> Capabilities -> Applications -> Operations.
 | 70-projects | Time-boxed change work |
 | 90-archive | Retired assets, kept by original ID |
 
-Rules: no passwords, tokens or keys in this repo (GOV-004). Change the master here, bump the version, add a dated note (GOV-009). Synced copy on the PC: `OneDrive\InXpress\Claude Collab\00 System\Governance\`.
+Rules: no passwords, tokens or keys in this repo (GOV-004). Change the master here, bump the version, add a dated note (GOV-009).
